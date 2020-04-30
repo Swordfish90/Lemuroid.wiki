@@ -1,5 +1,8 @@
 Welcome to the Lemuroid FAQs!
 
+### Why aren't my PSP or PSX roms detected?
+PSP and PSX systems only supports pbp and iso formats (with pbp the mandatory file format for multidisk games).
+
 ### Where does Lemuoroid stores save files?
 Lemuroid saves directory is _"/sdcard/Android/data/com.swordfish.lemuroid/files/saves"_, while states are store stored in _"/sdcard/Android/data/com.swordfish.lemuroid/files/states"_.
 
