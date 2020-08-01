@@ -1,5 +1,5 @@
 ### My games are not detected. How can I fix that?
-If your games are compressed, try unzipping them. If this doesn't work try putting ROMs into seperate directories, one for each system with the following names: _psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _a26_, _gg_.
+If your games are compressed, try unzipping them. If this doesn't work try putting ROMs into seperate directories, one for each system with the following names: _psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _atari2600_, _gg_.
 
 ### How does Lemuroid recognize my files?
 Lemuroid scans your files and tries to match them with a local copy of the [Libretro DB](https://db.libretro.com/). A ROM is detected when at least one of the following is true:
