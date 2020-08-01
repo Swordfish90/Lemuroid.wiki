@@ -1,3 +1,6 @@
+### My games are not detected. How can I fix that?
+If your games are compressed, try unzipping them. If this doesn't work try putting ROMs into seperate directories, one for each system with the following names: _psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _a26_, _gg_.
+
 ### How does Lemuroid recognize my files?
 Lemuroid scans your files and tries to match them with a local copy of the [Libretro DB](https://db.libretro.com/). A ROM is detected when at least one of the following is true:
 
@@ -5,7 +8,7 @@ Lemuroid scans your files and tries to match them with a local copy of the [Libr
 2. The game serial of a ".iso" file matches a db entry
 3. The file name matches a db entry
 4. The file extension uniquely identifies a platform (.nds, .n64, .gba, etc...)
-5. The file extension is supported by a platform (.iso, .bin, etc...) and the file is a direct child of a folder named as the platform (_psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _a26_, _gg_)
+5. The file extension is supported by a platform (.iso, .bin, etc...) and the file is a direct child of a folder named as the platform (_psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _atari2600_, _gg_)
 
 Single file zip archives are also supported.
 
@@ -16,4 +19,4 @@ Lemuroid only support zip compression and there should be only one file in the z
 This might happen because all the rules stated before do not apply. My suggestion is to split ROMs in separate folders named after each platform: _psp_, _fbneo_, _gba_, _gbc_, _gb_, _nes_, _snes_, _sms_, _genesis_, _n64_, _psx_, _a26_, _gg_.
 
 ### Why aren't my FinalBurn Neo ROMs detected?
-Lemuroid officially support only non-merged romsets which have the same CRC32 code as [Libretro DB](https://db.libretro.com/). If you still want to use these files, you can copy them into the internal roms directory located at _"/sdcard/Android/data/com.swordfish.lemuroid/files/roms/fbneo"_ .
+Lemuroid officially support only non-merged romsets which have the same CRC32 code as [Libretro DB](https://db.libretro.com/). If you still want to use the merged versions, copy them into the internal ROMs directory located at _"/sdcard/Android/data/com.swordfish.lemuroid/files/roms/fbneo"_ .
